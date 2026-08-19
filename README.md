@@ -1,5 +1,7 @@
 # Adaptive Search Dropdown
 
+**Created by [Rahul Khatri](https://github.com/rahulkhatri62)**
+
 A mobile-friendly, adaptive search dropdown widget for Flutter with support for single/multi-selection, infinite scrolling, asynchronous search, and **full UI customisation**.
 
 ## Features

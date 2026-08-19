@@ -1,6 +1,6 @@
 name: adaptive_search_dropdown
 description: "A mobile-friendly, adaptive search dropdown widget for Flutter with support for single/multi-selection, infinite scrolling, and asynchronous search."
-version: 0.0.1
+version: 0.0.2
 homepage: https://github.com/rahulkhatri62/adaptive_search_dropdown
 repository: https://github.com/rahulkhatri62/adaptive_search_dropdown
 issue_tracker: https://github.com/rahulkhatri62/adaptive_search_dropdown/issues

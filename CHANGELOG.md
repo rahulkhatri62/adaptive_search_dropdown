@@ -1,3 +1,6 @@
+## 0.0.2
+* Added author attribution to README.md
+
 ## 0.0.1
 
 * Initial release
